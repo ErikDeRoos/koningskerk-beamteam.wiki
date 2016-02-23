@@ -8,4 +8,5 @@ Voor een stabiele en lokaal draaiende build:
 
 # Dir structure
 Verwachte bestandsstructuur:
+
 [[https://github.com/ErikDeRoos/koningskerk-beamteam/blob/master/blob/images/dbstructuur.PNG|alt=directorie structuur]]
