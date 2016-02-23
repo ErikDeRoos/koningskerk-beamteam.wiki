@@ -8,14 +8,14 @@ Voor een stabiele en lokaal draaiende build:
 
 # Dir structure
 Verwachte bestandsstructuur:
-+-Resources
-| +-Database
-| | +-Common
-| | +-<andere databases>
-| | | +-instellingen.xml
-+-instellingen.xml
-+-masks.xml
-+-*.exe
-+-*.dll
-+-*.chm
-+-*.ico
+>+-Resources
+>| +-Database
+>| | +-Common
+>| | +-<andere databases>
+>| | | +-instellingen.xml
+>+-instellingen.xml
+>+-masks.xml
+>+-*.exe
+>+-*.dll
+>+-*.chm
+>+-*.ico
