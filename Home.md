@@ -8,14 +8,4 @@ Voor een stabiele en lokaal draaiende build:
 
 # Dir structure
 Verwachte bestandsstructuur:
->+-Resources
->| +-Database
->| | +-Common
->| | +-<andere databases>
->| | | +-instellingen.xml
->+-instellingen.xml
->+-masks.xml
->+-*.exe
->+-*.dll
->+-*.chm
->+-*.ico
+[[https://github.com/ErikDeRoos/koningskerk-beamteam/blob/images/dbstructuur.PNG|alt=directorie structuur]]
