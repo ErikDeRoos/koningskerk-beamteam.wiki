@@ -10,3 +10,6 @@ Voor een stabiele en lokaal draaiende build:
 Verwachte bestandsstructuur:
 
 [[https://github.com/ErikDeRoos/koningskerk-beamteam/blob/master/blob/images/dbstructuur.PNG|alt=directorie structuur]]
+
+# Release
+Kijk voor de laatste release op [de release pagina](https://github.com/ErikDeRoos/koningskerk-beamteam/releases)
