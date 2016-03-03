@@ -1,6 +1,6 @@
 Welcome to the koningskerk-beamteam wiki!
 
-# Release
+## Release
 Kijk voor de laatste release op [de release pagina](https://github.com/ErikDeRoos/koningskerk-beamteam/releases) of [download direct de zip](https://github.com/ErikDeRoos/koningskerk-beamteam/releases/download/v1.4.1/PowerpointGenerator.V1.4.1.stable.zip)
 
 # Voorbeeld
@@ -31,12 +31,23 @@ Krijg je [deze presentatie](https://github.com/ErikDeRoos/koningskerk-beamteam/r
 
 (Deze liturgie kan je [hier](https://github.com/ErikDeRoos/koningskerk-beamteam/releases/download/v1.4.1/voorbeeld.liturgie) downloaden om zelf te proberen in de applicatie zoals je hem in de release vindt)
 
-# Build
+## Waarom een liturgie generator
+Dit is een statische liturgie generator die je kunt gebruiken om Microsoft PowerPoint presentaties mee te maken.
+
+Voordelen:
+
+- Van tevoren overeenstemming krijgen over de presentatie door deze onderling uit te wisselen
+- Vereist weinig kennis om te presenteren
+- Genereren is zo eenvoudig als een lijstje invoeren
+- Eenvoudig aan te passen na genereren. Bijvoorbeeld video, audio en extra presentaties invoegen.
+- Ondersteuning voor extra visualisaties voor kinderen en mensen met de wens voor structuur.
+
+Zie voor een uitgebreide uitleg [deze wiki pagina](https://github.com/ErikDeRoos/koningskerk-beamteam/wiki/Waarom-een-liturgie-generator).
+
+## Build
 Voor een stabiele en lokaal draaiende build:
 * Master binnen halen en PowerpointGenerator builden in Release build
 * Verplaatsen naar je uitvoer map: *.exe, *.config, *.chm, *.ico, lib\*.dll
 
-# Database structuur
-Verwachte bestandsstructuur:
-
-[[https://github.com/ErikDeRoos/koningskerk-beamteam/blob/master/blob/images/dbstructuur.PNG|alt=directorie structuur]]
+## Contact
+Voor vragen over de inzet van dit programma of contributies aan de code kan je contact opnemen met 'erik punt de punt roos' bij 'luminis punt eu' (dat is een e-mailadres).
