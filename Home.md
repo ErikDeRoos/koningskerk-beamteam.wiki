@@ -52,4 +52,4 @@ Voor een stabiele en lokaal draaiende build:
 * Verplaatsen naar je uitvoer map: *.exe, *.config, *.chm, *.ico, lib\*.dll
 
 ## Contact
-Voor vragen over de inzet van dit programma of contributies aan de code kan je contact opnemen met 'erik punt de punt roos' bij 'luminis punt eu' (dat is een e-mailadres).
+Voor vragen over de inzet van dit programma of contributies aan de code kan je contact opnemen met 'erik punt de roos' bij 'luminis punt eu' (dat is een e-mailadres).
