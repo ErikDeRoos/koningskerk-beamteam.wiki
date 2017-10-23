@@ -1,7 +1,7 @@
 Welcome to the koningskerk-beamteam wiki!
 
 ## Release
-Kijk voor de laatste release op [de release pagina](https://github.com/ErikDeRoos/koningskerk-beamteam/releases) of [download direct de zip](https://github.com/ErikDeRoos/koningskerk-beamteam/releases/download/v1.5/PowerpointGenerator.V1.5.0.stable.zip)
+Kijk voor de laatste release op [de release pagina](https://github.com/ErikDeRoos/koningskerk-beamteam/releases) of [download direct de zip](https://github.com/ErikDeRoos/koningskerk-beamteam/releases/download/v2.0/PowerpointGenerator.V2.0.0.stable.zip)
 
 # Voorbeeld
 Bij deze invoer:
